@@ -1,6 +1,7 @@
 [package]
 name = "porta"
 version = "0.7.0"
+repository = "https://github.com/almide/porta"
 
 [permissions]
 allow = ["FS.read", "FS.write", "IO", "Env", "Time", "Net", "Abort", "Proc", "Fan", "Rand"]
