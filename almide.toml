@@ -4,14 +4,20 @@ version = "0.7.0"
 repository = "https://github.com/almide/porta"
 
 [permissions]
-allow = ["FS.read", "FS.write", "IO", "Env", "Time", "Net", "Abort", "Proc", "Fan", "Rand"]
+allow = ["FS.read", "FS.write", "IO.stdin", "IO.stdout", "IO.stderr", "Env.read", "Time", "Abort", "Proc"]
+fs = { read = ["*"], write = ["*"] }
+env = ["*"]
 # The only children: `sh` detaching the porta daemon (wasm_rt.wt_spawn_self; sh runs nothing
 # but `porta`) and `kill` (process.kill in wasm_rt.wt_kill). Tool commands from MCP clients run
 # in the native sandbox (wt_exec_sandboxed), outside the process family.
 proc = ["sh", "kill"]
 # The native sandbox is a package in this repository (sandbox/), so that another
 # host can build it in; its native code is porta's own.
-native = ["porta_sandbox"]
+native = ["porta_sandbox", "."]
+
+[permissions.of.porta_sandbox]
+allow = ["IO.stderr", "Env.read"]
+env = ["*"]
 
 [dependencies]
 porta_sandbox = { path = "sandbox" }
