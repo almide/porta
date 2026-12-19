@@ -1,6 +1,6 @@
 # Porta
 
-Porta is an Almide 0.70.0 WASM agent and team runtime, with MCP interoperability.
+Porta is an Almide 0.71.3 WASM agent and team runtime, with MCP interoperability.
 Almide owns CLI, manifests, capability checks and MCP. `examples/chat-agent` is
 the actual reasoning/control loop compiled to WASM.
 
@@ -95,7 +95,7 @@ otherwise builds it natively; the native path rebuilds every test binary and
 costs about an hour on a cold cache. Six of the nine files take the wasmtime
 path; `mcp_test`, `sandbox_test` and `wasm_rt_test` always build natively.
 
-CI is pinned to the published v0.70.0-rc1 artifact until the final release is out. JSON constructors and
+CI is pinned to the published v0.71.3 release. JSON constructors and
 accessors use `value.*`; serialization and typed key lookups use `json.*`.
 
 ## Security invariants
