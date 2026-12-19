@@ -1,6 +1,7 @@
 [package]
-name = "demo-agent"
+name = "demo_agent"
 version = "0.1.0"
 
 [permissions]
-allow = ["FS.read", "FS.write", "IO"]
+allow = ["FS.read", "FS.write", "IO.stdin", "IO.stdout"]
+fs = { read = ["*"], write = ["*"] }
