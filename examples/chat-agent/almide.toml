@@ -1,6 +1,6 @@
 [package]
-name = "porta-chat-agent"
+name = "porta_chat_agent"
 version = "0.1.0"
 
 [permissions]
-allow = ["IO"]
+allow = ["IO.stdin", "IO.stdout"]
