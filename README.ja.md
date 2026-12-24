@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="docs/assets/logo.png" alt="Porta" width="200">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/porta-cover-dark.png">
+    <img src="docs/assets/porta-cover.png" alt="Porta" width="720">
+  </picture>
 </p>
-
-<h1 align="center">Porta</h1>
 
 <p align="center">
   コマンドも AI エージェントも、与えた権限だけで動かす。<br>
